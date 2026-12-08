@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 596 596" role="img" aria-labelledby="title desc">
+  <title id="title">Logo</title>
+  <desc id="desc">Símbolo branco em forma de arco com quadrado vermelho sobre fundo circular preto.</desc>
+
+  <!-- Fundo circular -->
+  <circle cx="298" cy="293" r="279" fill="#111111" stroke="#242424" stroke-width="1"/>
+
+  <!-- Acento vermelho -->
+  <path d="M176.5 170.2
+           Q176.5 170.2 183.5 170.2
+           H215.5
+           Q222.5 170.2 222.5 177.2
+           V208.2
+           Q222.5 215.2 215.5 215.2
+           H183.5
+           Q176.5 215.2 176.5 208.2 Z"
+        fill="#F20D24"/>
+
+  <!-- Símbolo principal -->
+  <path d="M177.2 234.1
+           H343.7
+           C392.5 234.1 419.8 254.2 419.8 292.8
+           V408.8
+           H382.8
+           C377.1 408.8 373.8 405.4 373.8 399.8
+           V309.7
+           C373.8 286.7 361.5 275.2 337.7 275.2
+           H256.3
+           C232.5 275.2 220.9 286.7 220.9 309.7
+           V399.8
+           C220.9 405.4 217.5 408.8 211.9 408.8
+           H177.2 Z"
+        fill="#F5F5F5"/>
+</svg>
